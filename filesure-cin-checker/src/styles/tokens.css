@@ -1,0 +1,252 @@
+/* FileSure design-system tokens (aligned with exported canvas-kit tokens.css)
+ * plus local high-contrast/status semantic aliases for validator accessibility.
+ */
+:root {
+  /* Brand: lavender */
+  --lavender-200: #f6eff8;
+  --lavender-300: #f2e7f5;
+  --lavender-400: #e4cee9;
+  --lavender-500: #a860b9;
+  --lavender-600: #864d94;
+  --lavender-700: #6e3d7b;
+  --lavender-tint: #fbebff;
+  --lavender-disabled: #e7cded;
+  --lavender-hover-bg: #fcefff;
+  --brand: var(--lavender-500);
+  --brand-hover: var(--lavender-600);
+  /* High-contrast CTA surface (6.17:1 with white text, WCAG AA) */
+  --brand-btn: var(--lavender-600);
+  --brand-btn-hover: var(--lavender-700);
+
+  /* Secondary: rust */
+  --rust-200: #f6eee6;
+  --rust-300: #f2e6da;
+  --rust-400: #e4cbb2;
+  --rust-dot: #e07000;
+  --rust-500: #a75707;
+  --rust-600: #864606;
+  --rust-tint: #fff6ed;
+
+  /* Text: the greys the design uses */
+  --text-primary: #192839;
+  --text-secondary: #545454;
+  --text-muted: #6b6e78;
+  --text-faint: #777777;
+  --text-hint: #a4a4a4;
+  --text-body: #323232;
+  --text-note: #8a8d96;
+  --text-quiet: #9ca3af;
+  --text-dim: #6b7280;
+  --neutral-0: #ffffff;
+
+  /* Surfaces and lines */
+  --bg: #ffffff;
+  --surface-1: #fafafa;
+  --surface-2: #f9fafb;
+  --surface-3: #f2f2f2;
+  --border: #e5e7eb;
+  --border-strong: var(--border);
+  --border-input: #d1d5db;
+
+  /* Status colours: inside status badges and messages only */
+  --success-500: #16a34a;
+  --success-tint: #ecfdf3;
+  --success-200: #bbf7d0;
+  --success-ink: #15803d;
+  --success-badge: #23794b;
+  --error-500: #de1818;
+  --error-ink: #b91c1c;
+  --error-tint: #fef2f2;
+  --error-border: #fecaca;
+  --warning-500: #e07000;
+  --warning-ink: #b45309;
+  --warning-tint: #fff6ed;
+  --info-tint: #f5f3ff;
+  --info-border: #ddd6fe;
+  --info-ink: #5b21b6;
+
+  /* Dark band (footer): Ink black */
+  --ink-bg: #0a0d12;
+  --ink-text: #e2e8f0;
+  --ink-text-dim: #b9c4cf;
+  --ink-text-faint: #8fa0b3;
+  --ink-accent: #c79bd4;
+  --ink-strong: #ffffff;
+  --ink-line: rgba(255, 255, 255, 0.16);
+  --ink-line-faint: rgba(255, 255, 255, 0.1);
+  --ink-hover: rgba(255, 255, 255, 0.1);
+  --ink-panel: rgba(255, 255, 255, 0.03);
+  --ink-rule: rgba(168, 96, 185, 0.7);
+
+  /* Type: Geist for text, Geist Mono for code */
+  --font-sans: "Geist", system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+
+  /* The six data-page steps, size and line height */
+  --type-caption: 12px;
+  --type-caption-lh: 18px;
+  --type-body: 14px;
+  --type-body-lh: 20px;
+  --type-emphasis: 16px;
+  --type-emphasis-lh: 24px;
+  --type-title: 20px;
+  --type-title-lh: 26px;
+  --type-page: 24px;
+  --type-page-lh: 32px;
+  --type-display: 32px;
+  --type-display-lh: 38px;
+
+  /* Weights and tracking */
+  --w-regular: 400;
+  --w-medium: 500;
+  --w-semibold: 600;
+  --w-bold: 700;
+  --tracking-tight: -0.01em;
+  --tracking-display: -0.02em;
+  --tracking-caps: 0.06em;
+  --tracking-caps-tight: 0.05em;
+  --tracking-caps-loose: 0.07em;
+  --tracking-caps-wide: 0.08em;
+  --tracking-eyebrow: 0.04em;
+  --tracking-badge: 0.5px;
+  --tracking-figure: -0.3px;
+  --tracking-pill: 0.05em;
+
+  /* Named text styles (--ts-*) */
+  --ts-caption: var(--w-regular) var(--type-caption) / var(--type-caption-lh)
+    var(--font-sans);
+  --ts-caption-medium: var(--w-medium) var(--type-caption) /
+    var(--type-caption-lh) var(--font-sans);
+  --ts-caption-semibold: var(--w-semibold) var(--type-caption) /
+    var(--type-caption-lh) var(--font-sans);
+  --ts-caption-bold: var(--w-bold) var(--type-caption) / var(--type-caption-lh)
+    var(--font-sans);
+  --ts-caption-pill: var(--w-medium) var(--type-caption) / 24px var(--font-sans);
+  --ts-caption-pill-semibold: var(--w-semibold) var(--type-caption) / 24px
+    var(--font-sans);
+  --ts-caption-airy: var(--w-regular) var(--type-caption) / 1.55
+    var(--font-sans);
+  --ts-caption-medium-airy: var(--w-medium) var(--type-caption) / 1.55
+    var(--font-sans);
+  --ts-caption-semibold-airy: var(--w-semibold) var(--type-caption) / 1.55
+    var(--font-sans);
+  --ts-eyebrow: var(--w-semibold) var(--type-caption) / var(--type-body-lh)
+    var(--font-sans);
+  --ts-footer-label: var(--w-semibold) 11px / 16px var(--font-sans);
+  --ts-footer-link: var(--w-regular) 13px / 20px var(--font-sans);
+  --ts-footer-small: var(--w-regular) 12.5px / 15px var(--font-sans);
+  --ts-disclaimer: var(--w-regular) 12.5px / 20px var(--font-sans);
+  --ts-page-note: var(--w-regular) 12.5px / 18.75px var(--font-sans);
+
+  --ts-body: var(--w-regular) var(--type-body) / var(--type-body-lh)
+    var(--font-sans);
+  --ts-body-medium: var(--w-medium) var(--type-body) / var(--type-body-lh)
+    var(--font-sans);
+  --ts-body-semibold: var(--w-semibold) var(--type-body) / var(--type-body-lh)
+    var(--font-sans);
+  --ts-body-bold: var(--w-bold) var(--type-body) / var(--type-body-lh)
+    var(--font-sans);
+  --ts-body-airy: var(--w-regular) var(--type-body) / 1.55 var(--font-sans);
+  --ts-body-loose: var(--w-regular) var(--type-body) / 1.5 var(--font-sans);
+  --ts-body-relaxed: var(--w-regular) var(--type-body) / 21px var(--font-sans);
+
+  --ts-emphasis: var(--w-regular) var(--type-emphasis) /
+    var(--type-emphasis-lh) var(--font-sans);
+  --ts-emphasis-medium: var(--w-medium) var(--type-emphasis) /
+    var(--type-emphasis-lh) var(--font-sans);
+  --ts-emphasis-medium-tight: var(--w-medium) var(--type-emphasis) / 20px
+    var(--font-sans);
+  --ts-emphasis-semibold: var(--w-semibold) var(--type-emphasis) /
+    var(--type-emphasis-lh) var(--font-sans);
+  --ts-emphasis-bold: var(--w-bold) var(--type-emphasis) /
+    var(--type-emphasis-lh) var(--font-sans);
+
+  --ts-title: var(--w-regular) var(--type-title) / var(--type-title-lh)
+    var(--font-sans);
+  --ts-title-medium: var(--w-medium) var(--type-title) / var(--type-title-lh)
+    var(--font-sans);
+  --ts-title-semibold: var(--w-semibold) var(--type-title) /
+    var(--type-title-lh) var(--font-sans);
+  --ts-title-bold: var(--w-bold) var(--type-title) / var(--type-title-lh)
+    var(--font-sans);
+
+  --ts-page: var(--w-regular) var(--type-page) / var(--type-page-lh)
+    var(--font-sans);
+  --ts-page-medium: var(--w-medium) var(--type-page) / var(--type-page-lh)
+    var(--font-sans);
+  --ts-page-semibold: var(--w-semibold) var(--type-page) / var(--type-page-lh)
+    var(--font-sans);
+  --ts-page-bold: var(--w-bold) var(--type-page) / var(--type-page-lh)
+    var(--font-sans);
+  --ts-stat: var(--w-semibold) var(--type-page) / 28px var(--font-sans);
+
+  --ts-display: var(--w-regular) var(--type-display) / var(--type-display-lh)
+    var(--font-sans);
+  --ts-display-semibold: var(--w-semibold) var(--type-display) /
+    var(--type-display-lh) var(--font-sans);
+  --ts-display-bold: var(--w-bold) var(--type-display) / var(--type-display-lh)
+    var(--font-sans);
+
+  --ts-code: var(--w-regular) var(--type-caption) / var(--type-caption-lh)
+    var(--font-mono);
+  --ts-code-medium: var(--w-medium) var(--type-caption) / var(--type-caption-lh)
+    var(--font-mono);
+  --ts-code-semibold: var(--w-semibold) var(--type-caption) /
+    var(--type-caption-lh) var(--font-mono);
+  --ts-code-body: var(--w-regular) var(--type-body) / var(--type-body-lh)
+    var(--font-mono);
+  --ts-code-emphasis-medium: var(--w-medium) var(--type-emphasis) /
+    var(--type-emphasis-lh) var(--font-mono);
+  --ts-kbd: var(--w-medium) var(--type-caption) / 1 var(--font-mono);
+  --ts-list-search: var(--w-regular) 13px / normal var(--font-sans);
+
+  /* Role aliases */
+  --ts-button: var(--ts-body-medium);
+  --ts-button-small: var(--ts-caption-medium);
+  --ts-chip: var(--ts-caption-medium);
+  --ts-label: var(--ts-caption);
+  --ts-meta: var(--ts-caption);
+
+  /* Spacing: 4px grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --site-header-height: 61px;
+
+  /* Radii */
+  --radius-control-base: 6px;
+  --radius-control: var(--radius-control-base);
+  --radius-field: 10px;
+  --radius-card: 14px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 20px 0 rgba(0, 0, 0, 0.04);
+  --shadow-ring: 0 0 0 3px var(--lavender-300);
+  --shadow-pop: 0 8px 28px 0 rgba(16, 24, 40, 0.1);
+
+  /* Motion */
+  --motion-press: 100ms;
+  --motion-hover: 120ms;
+  --motion-open: 180ms;
+  --motion-close: 120ms;
+  --motion-move: 200ms;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --focus-ring: 2px solid var(--brand);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-press: 1ms;
+    --motion-hover: 1ms;
+    --motion-open: 1ms;
+    --motion-close: 1ms;
+    --motion-move: 1ms;
+  }
+}
